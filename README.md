@@ -2,95 +2,56 @@
 ## DATE:3/11/2026
 
 ## AIM:
-To create a complete three-dimensional mechanical component from the given two-dimensional orthographic projection drawing using Autodesk Fusion 360 software. The main objective of this experiment is to understand the conversion of engineering drawings into 3D models by using various sketching, dimensioning, modifying and solid modelling operations.
-The experiment also helps to develop practical knowledge of different geometric construction tools and modelling techniques. The given component is constructed by interpreting its front view, top view and right-side view. The specified dimensions, circular portions, curved surfaces, rectangular sections and extended features are considered while developing the final model.
+To create and draft the given 2D engineering sketch using Autodesk Fusion by applying sketching tools, geometric constraints, dimensions, mirror and trim operation.
 
 ## REQUIREMENTS:
-1.Autodesk Fusion 360: The primary Computer-Aided Design (CAD) software used for 3D modeling and sketching.  
-2.Windows 10: The operating system required to run the software smoothly.  
-3.16 GB of RAM: Required for smooth system performance (integrated graphics with 1 GB or more is recommended).  
-4.Internet Connection: A download speed of 2.5 Mbps or faster, and an upload speed of 500 Kbps or faster.
+1. Autodesk fusion 360.
+2. Windows 10.
+3. 16 GB of RAM (integrated graphics recommend 2 GB or more.)
+4. 2.5 Mbps or faster download;500 Kbps or faster upload.
 
-##Requirements / Tools Needed  
-The following drawing instruments and materials are required:  
-1. Drawing Sheet: Used to draw the orthographic views of the given component.  
-2. Drawing Board: Provides a flat and stable surface for drawing.  
-3. Mini Drafter / T-Square: Used to draw horizontal and vertical lines accurately.  
-4. Set Squares: Used to draw perpendicular and parallel lines.  
-5. Scale: Used to measure and mark the given dimensions.  
-6. Compass: Used to draw circular and semicircular portions.  
-7. Divider: Used to transfer measurements accurately.  
-8. Pencil (2H): Used to draw construction lines and object outlines.  
-9. Eraser: Used to remove unwanted construction lines.  
-10. French Curve: Used to draw smooth curved portions wherever required.  
-3. Given Dimensions  
-The important dimensions of the given component are:
-Description Dimension
-Length of main portion 52 mm
-Additional width indicated 11 mm
-Overall width 40 mm
-Height of component 32 mm
-Central gap 18 mm
-Upper and lower portions 11 mm each
-Length of extended portion 32 mm
-Distance from hole centre to Shoulder 36 mm
-Radius of rounded end R16 mm
-Diameter of front hole Ø16 mm
-Diameter of right-side hole Ø18 mm
+## PROCEDURE:
+1.Open a New File and Start Sketching
 
-5. Procedure  
-Step 1: Study the given drawing  
-*First, carefully observe the given engineering drawing.  
-*Identify the three views: Top View, Front View and Right Side View.  
-*Note the dimensions, holes, slots, rectangular portions and curved surfaces.  
-*Understand the position of each view and their relationship.  
-*Select a suitable scale, preferably 1:1 if the drawing sheet permits.
-<img width="952" height="700" alt="image" src="https://github.com/user-attachments/assets/bcdc9429-dd19-4b5d-b6c9-b98112b36220" />
+First, open Autodesk Fusion and create a new design file. Click on the Sketch option available in the toolbar to begin the sketching process. This will help us create the basic 2D shape that is needed for the model.
 
-Step 2: Draw the Front View  
-*First, draw a horizontal reference line for the Front View.  
-*Mark the centre point of the rounded portion.  
-*Draw a semicircular end using a radius of 16 mm.  
-*Draw a circular hole of diameter 16 mm at the centre of the rounded end.  
-*Extend the horizontal lines to form the rectangular main body.  
-*Mark the distance of 36 mm from the hole centre to the shoulder.  
-*Draw the extended rectangular portion with a length of 32 mm.  
-*Draw the vertical boundary lines to complete the main body.  
-*Add the centre line through the circular hole.  
-*Draw the hidden lines to represent the internal edges.
-Step 3: Draw the Top View  
-*Draw the Top View above the Front View.  
-*Project the required vertical construction lines from the Front View.  
-*Mark the overall width as 40 mm.  
-*Divide the width into three portions: 11 mm, 18 mm and 11 mm.  
-*Draw the upper and lower rectangular portions.  
-*Construct the central open slot with a width of 18 mm.
-<img width="1135" height="682" alt="image" src="https://github.com/user-attachments/assets/3fc66bdb-1912-41e8-94bc-97d4ad8a1308" />
+2.Select a Plane for Sketching
 
-*Mark the horizontal dimensions according to the given drawing.  
-*Draw the extended rectangular portion on the right side.  
-*Represent the hidden edges using dashed lines.  
-*Draw the necessary centre lines to indicate the position of the holes.
+After selecting the Sketch option, choose any suitable plane such as XY, XZ or YZ plane based on the required drawing. Once the plane is selected, the sketching workspace will open, where the drawing can be created.
+<img width="1917" height="752" alt="image" src="https://github.com/user-attachments/assets/880da779-e3d9-471b-afc3-acc71be04ed5" />
 
-Step 4: Draw the Right Side View  
-*Draw the Right Side View on the right side of the Front View.  
-*Project the necessary horizontal lines from the Front View.  
-*Draw the outer rectangular boundary with a width of 40 mm and a height of 32 mm.  
-*Mark the centre of the view.  
-*Draw the circular hole with a diameter of 18 mm.  
-*Draw the horizontal and vertical centre lines passing through the circular hole.  
-*Represent the internal edges using hidden lines.  
-*Complete the Right Side View according to the given dimensions.
-<img width="1025" height="491" alt="image" src="https://github.com/user-attachments/assets/d1e0b1d6-dbe8-4055-ba0a-e81e8363d9e4" />
+3.Draw the Required Sketch Using Sketch Tools
 
-Step 5: Finishing the Drawing  
-*Check the alignment of all three orthographic views.  
-*Darken the visible outlines using a suitable pencil.  
-*Draw hidden edges using dashed lines.  
-*Draw centre lines using thin chain lines.  
-*Add all necessary dimensions, arrows and extension lines.  
-*Erase unwanted construction lines.  
-*Check the accuracy and neatness of the completed drawing.
+Use the sketching tools available under the Create menu to draw the required shape. Different tools such as Line, Rectangle, Circle, Arc, Polygon, Ellipse and other sketching options can be used according to the drawing. Select the appropriate tool and draw the shape by clicking the required points on the workspace. These tools help to create the outline of the model accurately.
+<img width="320" height="457" alt="image" src="https://github.com/user-attachments/assets/dcb4bc18-66eb-43f5-83e0-f6dcdf44ddf7" />
+
+4.Modify the Sketch Using Modify Tools
+
+After creating the basic sketch, use the Modify menu to make changes wherever necessary. Tools such as Fillet, Chamfer, Trim, Extend, Break, Sketch Scale, Offset and Move/Copy are available to edit the sketch. These features help to adjust the shape, remove unwanted portions, modify edges and improve the overall accuracy of the drawing.
+<img width="255" height="322" alt="image" src="https://github.com/user-attachments/assets/58a93eff-236d-4283-9a4c-c3f5c8bc640b" />
+
+5.Check and Measure the Sketch
+
+Use the Inspect menu and select the Measure option to check the dimensions of the sketch. By selecting the required lines, edges or points, the dimensions can be viewed. This helps to verify the measurements and make sure the sketch is drawn properly according to the given requirements.
+<img width="745" height="497" alt="image" src="https://github.com/user-attachments/assets/51b5c16a-86be-4240-99c5-f63e18bcada9" />
+
+
+6.Finish the Sketch
+
+After completing the drawing and checking its dimensions, click on the Finish Sketch option. This closes the sketching workspace and saves the completed 2D sketch as the base for creating the 3D model.
+<img width="657" height="227" alt="image" src="https://github.com/user-attachments/assets/4d6f9f02-f01b-4da8-bab1-1858bac8fac2" />
+
+
+7.Convert the Sketch into a 3D Model Using Extrude
+
+Select the completed sketch and use the Extrude option from the Create menu under the Solid workspace. Enter the required extrusion distance and choose the appropriate operation. Extrude adds thickness or depth to the 2D sketch and converts it into a three-dimensional model. After setting the required value, click OK to complete the operation.
+<img width="547" height="630" alt="image" src="https://github.com/user-attachments/assets/e5d7b9ae-c89b-41a3-82fd-0d639c2f69a7" />
+
+8.Create a Drawing Sheet According to ISO Standard
+
+Once the 3D model is completed, change the workspace from Design to Drawing. Select Drawing and choose From Design to create a drawing sheet from the finished model. Select the required sheet size and standard settings. Place the necessary views such as front view, top view, side view and isometric view on the drawing sheet. This helps to represent the 3D model clearly in a technical drawing format.
+<img width="372" height="475" alt="image" src="https://github.com/user-attachments/assets/43b76f5b-c301-4458-b1e0-fbacedc858d1" />
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
@@ -99,11 +60,5 @@ Step 5: Finishing the Drawing
 <img width="984" height="586" alt="Screenshot 2026-11-07 181458" src="https://github.com/user-attachments/assets/aee7bcc7-bee6-4c42-b42c-3bf781397316" />
 <img width="1007" height="697" alt="Screenshot 2026-11-07 183550" src="https://github.com/user-attachments/assets/fcf571ee-7369-4a3e-b2be-bfaf74af553f" />
 
-
-
 ## RESULT:
-Thus, the 3D solid model was successfully created from the given 2D orthographic projection views using Autodesk Fusion 360. The front view, top view, and right-side view were carefully studied and converted into an accurate three-dimensional model by applying suitable sketching, dimensioning, and solid modelling operations.
-
-All the required geometric features, shapes, and dimensions were accurately incorporated into the final model. The completed 3D model was checked for proper alignment, accuracy, and neatness. The corresponding engineering drawing sheet was also generated with the necessary dimensions and annotations according to ISO standards.
-
-Hence, the experiment was successfully completed, and the conversion of 2D orthographic projection views into a 3D solid model was achieved using Autodesk Fusion 360.
+Thus, the given 2D engineering sketch was successfully designed and drafted using Autodesk Fusion sketching tools, dimensions and geometric constraints.
